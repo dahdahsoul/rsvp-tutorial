@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Jessica & Darrel Wedding</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="guests.js"></script>
+<script src="script.js"></script>
+
+</head>
+
+<body>
+
+<div class="hero">
+<h1>Jessica & Darrel</h1>
+<p>We joyfully invite you to our wedding</p>
+<p class="date">June 20, 2026</p>
+</div>
+
+
+<div class="container">
+
+<h2>RSVP</h2>
+
+<form id="rsvpForm">
+
+<label>Your Name</label>
+<input type="text" id="name" required>
+
+<label>Will you attend?</label>
+<select id="attending">
+<option value="Yes">Joyfully Accept</option>
+<option value="No">Regretfully Decline</option>
+</select>
+
+<button type="submit">Submit RSVP</button>
+
+</form>
+
+
+<div id="qrSection" style="display:none;">
+<h3>Your Guest QR Code</h3>
+<div id="qrcode"></div>
+<p>Show this QR at the wedding entrance.</p>
+</div>
+
+</div>
+
+</body>
+</html>

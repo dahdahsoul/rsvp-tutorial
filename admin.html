@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Wedding Admin</title>
+
+<style>
+
+body{
+font-family:Arial;
+padding:40px;
+}
+
+table{
+border-collapse:collapse;
+width:100%;
+}
+
+th,td{
+border:1px solid #ddd;
+padding:10px;
+}
+
+th{
+background:#eee;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>RSVP Guest List</h2>
+
+<table>
+
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Attending</th>
+</tr>
+</thead>
+
+<tbody id="list"></tbody>
+
+</table>
+
+<script>
+
+let rsvp = JSON.parse(localStorage.getItem("rsvp") || "[]");
+
+const table = document.getElementById("list");
+
+rsvp.forEach(g =>{
+
+const row = document.createElement("tr");
+
+row.innerHTML = `
+<td>${g.id}</td>
+<td>${g.name}</td>
+<td>${g.attending}</td>
+`;
+
+table.appendChild(row);
+
+});
+
+</script>
+
+</body>
+</html>

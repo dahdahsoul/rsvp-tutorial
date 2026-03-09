@@ -1,0 +1,49 @@
+const guests = [
+
+"James Smith",
+"Olivia Johnson",
+"Liam Williams",
+"Emma Brown",
+"Noah Jones",
+"Ava Garcia",
+"William Miller",
+"Sophia Davis",
+"Benjamin Rodriguez",
+"Isabella Martinez",
+
+"Lucas Hernandez",
+"Mia Lopez",
+"Ethan Gonzalez",
+"Charlotte Wilson",
+"Alexander Anderson",
+"Amelia Thomas",
+"Daniel Taylor",
+"Harper Moore",
+"Matthew Jackson",
+"Evelyn Martin",
+
+"Joseph Lee",
+"Abigail Perez",
+"Samuel Thompson",
+"Emily White",
+"David Harris",
+"Elizabeth Sanchez",
+"Andrew Clark",
+"Sofia Ramirez",
+"Joshua Lewis",
+"Avery Robinson",
+
+"Christopher Walker",
+"Ella Young",
+"Anthony Allen",
+"Scarlett King",
+"Ryan Wright",
+"Grace Scott",
+"Jonathan Torres",
+"Chloe Nguyen",
+"Justin Hill",
+"Victoria Flores",
+
+"150 Guest Placeholder"
+
+];
